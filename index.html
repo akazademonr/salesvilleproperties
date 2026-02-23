@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Salesville Properties | Luxury Real Estate Lagos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#002466",
+                        "accent": "#C5A059",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#0f1623",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 group" href="#">
+<span class="material-symbols-outlined text-primary dark:text-accent text-3xl">domain</span>
+<span class="text-xl font-bold tracking-tight text-primary dark:text-slate-100">Salesville <span class="text-accent">Properties</span></span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-accent transition-colors" href="#">Properties</a>
+<a class="text-sm font-medium hover:text-accent transition-colors" href="#">Services</a>
+<a class="text-sm font-medium hover:text-accent transition-colors" href="#">About</a>
+<a class="text-sm font-medium hover:text-accent transition-colors" href="#">Contact</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-slate-100 dark:bg-slate-800 rounded px-3 py-1.5">
+<span class="material-symbols-outlined text-slate-400 text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40 placeholder:text-slate-400" placeholder="Search areas..." type="text"/>
+</div>
+<button class="bg-primary text-white px-5 py-2 rounded text-sm font-bold hover:bg-opacity-90 transition-all">
+                        List Property
+                    </button>
+</div>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-[85vh] w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Luxury high-end penthouse overlooking Victoria Island Lagos skyline" style="background-image: linear-gradient(to right, rgba(0, 36, 102, 0.7), rgba(0, 36, 102, 0.2)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYNzVLwVvV-W7QK-5zNR0pTejeMMRgFVRgfvCd31Y2EE-RzLOoNDmI7VGyY5-Oy6l4R47iHIeByWnKIJp8gOFdwvGkBTsI0l8zZuHVR66KCnwNnqh3zVU1xMbVUdyj6zDK9eFDjZaLRvcRFCVaTGsRQtvDmdMbWciYvbnd1Ux8-XBwij_o-ZlIYDJtmhrrQdnRHbaOmLGyOS01chMw9Szam1GqbXqolr-qgJzttI2V-oh3IivesmjFGSvdnHkliDzXx4jzcl0Y428');">
+</div>
+<div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center items-start">
+<div class="max-w-2xl space-y-6">
+<h1 class="text-5xl md:text-7xl font-black text-white leading-tight tracking-tight">
+                    Find Your Perfect <br/><span class="text-accent">Property in Lagos</span>
+</h1>
+<p class="text-lg md:text-xl text-slate-200 font-light">
+                    Verified listings. Trusted real estate experts. Experience the pinnacle of luxury living in Nigeria's most prestigious neighborhoods.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-accent text-primary px-8 py-4 rounded font-bold text-lg hover:bg-white transition-all shadow-lg">
+                        View Properties
+                    </button>
+<button class="border-2 border-white text-white px-8 py-4 rounded font-bold text-lg hover:bg-white/10 transition-all backdrop-blur-sm">
+                        Book a Viewing
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Property Showcase Section -->
+<section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-3xl font-bold text-primary dark:text-slate-100">Featured Properties</h2>
+<div class="h-1 w-20 bg-accent mt-2"></div>
+</div>
+<a class="text-primary dark:text-accent font-semibold flex items-center gap-1 hover:underline" href="#">
+                Explore All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Property Card 1 -->
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-slate-100 dark:border-slate-800 group">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500" data-alt="Modern ultra-luxury penthouse interior in Ikoyi Lagos" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZxlVJXYyezf8eWMOXHqCD-NF1biNlf3uc4_yujN9v7GNwuHwRmEJCsVwk12GZyXyDv7QtkdlUipycA-g3-OHXDeNqU_7MVNTqBRwptk7_ic6pnOQ7wU3RRL5Aew_pFGYJiAK9mDAiVyByi7yxRqJ4mcwqzPTm_EdzH8yHHNZq4werhx2k2IhQa1ZukRWLN-DNmw5PXGjqqMAk4lOg_YRzwdwAC5eTzqOZ530ykRHXvLrrRrwPhBMyrdLxMNNPfiP0pAIhhjRaLhA');"></div>
+<div class="absolute top-4 left-4 bg-primary/90 text-white text-xs font-bold px-3 py-1 rounded">FEATURED</div>
+</div>
+<div class="p-6 space-y-3">
+<h3 class="text-xl font-bold text-primary dark:text-slate-100">The Azure Penthouse</h3>
+<div class="flex items-center gap-1 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-sm text-accent">location_on</span>
+                        Ikoyi, Lagos
+                    </div>
+<p class="text-accent text-xl font-black">₦450,000,000</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-1">Ultra-luxury 5-bedroom penthouse with private terrace and ocean view.</p>
+<button class="w-full mt-4 border border-primary/20 text-primary dark:text-slate-100 dark:border-slate-700 py-2.5 rounded font-bold hover:bg-primary hover:text-white transition-colors">
+                        View Details
+                    </button>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-slate-100 dark:border-slate-800 group">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500" data-alt="Elegant white villa with private pool in Victoria Island" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBUUvbskGOXeMS7zxUfJSa62GUP0AT9r1wvcLuXWe5QNdW-2SNPi07X4ap1DxQHSZEZlaJau7erYIBOeqIX1pDN72Ahv_xiQbgRx4B2d2pifb6YYmyZmafmDzkBtAqmZUMwyZbFKtNkfsw_L6y1N3DmLTAp3ea9mCrmRca9XURNrOjJfNsg3GagCrrBilNceu5HW-K6fIQJFM1IBTJVqv8Ht_QSgnzXKOwz32opXpTUOEIB678ogV-y6Z_4DR7N-BMogtMj0AX9bxk');"></div>
+</div>
+<div class="p-6 space-y-3">
+<h3 class="text-xl font-bold text-primary dark:text-slate-100">Victoria Island Villa</h3>
+<div class="flex items-center gap-1 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-sm text-accent">location_on</span>
+                        VI, Lagos
+                    </div>
+<p class="text-accent text-xl font-black">₦380,000,000</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-1">Modern minimalist architecture in a prestigious gated community.</p>
+<button class="w-full mt-4 border border-primary/20 text-primary dark:text-slate-100 dark:border-slate-700 py-2.5 rounded font-bold hover:bg-primary hover:text-white transition-colors">
+                        View Details
+                    </button>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow border border-slate-100 dark:border-slate-800 group">
+<div class="relative h-64 overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center group-hover:scale-110 transition-transform duration-500" data-alt="Spacious family mansion with garden in Lekki Phase 1" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9vISNMoFZysXFgvecjz9jB_TFbAKzaDyAacoFXbjYXyzGO7M_HWHe6Mgthu_YeNq9h789UkJ3tRhuzi8HNDehOrfhsH6kLyYuBOp0l2MUKMdtGVl7rep8LT4k9Rrqd-l-EQ7E4YZN0rqsfKx9oDJzbGnkOGXapmFRmV7iuqZFJE73QV5zLzf6TPWaftI9GSh3vwRj2HXw5ibgRca4MiG-18AjqZr5fWdgrQJxPKOm65lakybERTZzMBfGj56gE5uiZPiVLIqnNaY');"></div>
+</div>
+<div class="p-6 space-y-3">
+<h3 class="text-xl font-bold text-primary dark:text-slate-100">Lekki Phase 1 Mansion</h3>
+<div class="flex items-center gap-1 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-sm text-accent">location_on</span>
+                        Lekki, Lagos
+                    </div>
+<p class="text-accent text-xl font-black">₦250,000,000</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-1">Spacious family home with private swimming pool and automated gates.</p>
+<button class="w-full mt-4 border border-primary/20 text-primary dark:text-slate-100 dark:border-slate-700 py-2.5 rounded font-bold hover:bg-primary hover:text-white transition-colors">
+                        View Details
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Section -->
+<section class="bg-slate-50 dark:bg-slate-900/50 py-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-primary dark:text-slate-100">Why Choose Salesville</h2>
+<p class="text-slate-600 dark:text-slate-400 mt-4 max-w-xl mx-auto">We provide a seamless and secure real estate experience in the heart of Lagos, built on trust and professional expertise.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col items-center text-center space-y-4">
+<div class="size-16 bg-primary/10 rounded-full flex items-center justify-center text-primary dark:text-accent">
+<span class="material-symbols-outlined text-4xl">verified_user</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-slate-100">Verified Listings</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Every property on our platform undergoes a rigorous physical and legal verification process.</p>
+</div>
+<div class="flex flex-col items-center text-center space-y-4">
+<div class="size-16 bg-primary/10 rounded-full flex items-center justify-center text-primary dark:text-accent">
+<span class="material-symbols-outlined text-4xl">support_agent</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-slate-100">Trusted Advisors</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Our team of experts provides data-driven professional guidance for every luxury investment.</p>
+</div>
+<div class="flex flex-col items-center text-center space-y-4">
+<div class="size-16 bg-primary/10 rounded-full flex items-center justify-center text-primary dark:text-accent">
+<span class="material-symbols-outlined text-4xl">lock</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-slate-100">Secure Transactions</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">End-to-end encryption and legal support for all financial dealings to protect your assets.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-primary dark:text-slate-100">What Our Clients Say</h2>
+<div class="h-1 w-20 bg-accent mx-auto mt-2"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="bg-white dark:bg-slate-900 p-8 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm relative">
+<span class="material-symbols-outlined absolute top-6 right-8 text-primary/10 text-6xl">format_quote</span>
+<div class="flex gap-1 text-accent mb-4">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 italic mb-6 leading-relaxed">
+                    "Salesville Properties made finding my dream home in Ikoyi incredibly easy. Their attention to detail and transparency is unmatched in Lagos."
+                </p>
+<div class="flex items-center gap-3">
+<div class="size-10 bg-slate-200 rounded-full bg-cover" data-alt="Portrait of male client" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAnvBz-GbOJ_xSzEyP1DlNQR2briboN0-BqeTEWyTCmxS2XvsgHPi4nLFUjcetvX2juZ4Cq56rZUray8f9SFIrZ_YNaeD-0WlWfGkhdSIROIw5c42J5KUFXPBzTFtULRjvexZzbYgydq8_J-0UXrolpf1zcOEzojIQQPJN4Ediu_uIo6gXEAmWKMZ0nHaV9SquBCE8jtF-L9sEDY4XiDktfxa9dcxjsOSYoIG0KvIIxLgF34z2T7s7dS8ahixMbocRbs6fAsV4y-Lw');"></div>
+<div>
+<p class="font-bold text-primary dark:text-slate-100 text-sm">Adewale Johnson</p>
+<p class="text-xs text-slate-500">CEO, Tech Frontiers</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-white dark:bg-slate-900 p-8 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm relative">
+<span class="material-symbols-outlined absolute top-6 right-8 text-primary/10 text-6xl">format_quote</span>
+<div class="flex gap-1 text-accent mb-4">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 italic mb-6 leading-relaxed">
+                    "The most professional real estate experience I've had in Nigeria. They actually verify every document. Highly recommended for Diaspora investors."
+                </p>
+<div class="flex items-center gap-3">
+<div class="size-10 bg-slate-200 rounded-full bg-cover" data-alt="Portrait of female client" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBSqe-XP7PmZjaOojUbIaO5yDzvdRKL4L4yP_gc0QoRKCmvJLySD2EvRGcMElnzfSb0RTiOlzP84xPh0ZAiJ0qyLr8g5m_95-gENp4r1G5jwd6oJEiqL6TS5cydybzXwEEWRBhzJEPLA1ugdzt-dA6bh2CjJs1rx7JusBDXNZZCB7Dzo3xAuhRp9O_9YnLCvPX_qru1iXCA1kuDUcjx4tr7kJm9aCGtPgdycHg2wSvDqWr8xnhFms10f5gTr-4HZEC6cXL4eIC0OIg');"></div>
+<div>
+<p class="font-bold text-primary dark:text-slate-100 text-sm">Chinelo Okafor</p>
+<p class="text-xs text-slate-500">Investment Banker</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-white dark:bg-slate-900 p-8 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm relative">
+<span class="material-symbols-outlined absolute top-6 right-8 text-primary/10 text-6xl">format_quote</span>
+<div class="flex gap-1 text-accent mb-4">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 italic mb-6 leading-relaxed">
+                    "Buying property in Lekki can be stressful, but Salesville took care of everything from inspection to legal handover. Exceptional service."
+                </p>
+<div class="flex items-center gap-3">
+<div class="size-10 bg-slate-200 rounded-full bg-cover" data-alt="Portrait of male client" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_aIgu33Am2QKt8e6qaR1VXlUIJvp6lGy8b1RiGz8vfGoABStq4NPNwNyAtX5mGPPxoa2AC5RMP043jU1-3ReBvghbJqcPtrVyIN_pBHUQlojf-PbkUKAPoTOImPKtp6tt2sLp3n9wTy3slzsP41AedrRx2N8WIOtcjsGNNqCpPO4zBI4J5aJzo5rdxxlrpQ3g1ht1cgzz4ZgycHjgdWxv18pZWB4qQE0Jizj9wVqfpzlPOURGc6s5FTboNnpSlz25aJvOOdly36M');"></div>
+<div>
+<p class="font-bold text-primary dark:text-slate-100 text-sm">Tunde Bakare</p>
+<p class="text-xs text-slate-500">Property Investor</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Inquiry Form Section -->
+<section class="bg-primary py-20 overflow-hidden relative">
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle, #C5A059 1px, transparent 1px); background-size: 30px 30px;"></div>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+<h2 class="text-4xl font-bold text-white mb-4">Request a Callback</h2>
+<p class="text-slate-300 mb-12">Looking for something specific? Let our experts find the perfect match for you.</p>
+<form class="bg-white dark:bg-slate-900 p-8 rounded-xl shadow-2xl grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-500">Full Name</label>
+<input class="w-full rounded border-slate-200 dark:border-slate-800 dark:bg-slate-800 focus:border-accent focus:ring-accent text-sm" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-500">Email Address</label>
+<input class="w-full rounded border-slate-200 dark:border-slate-800 dark:bg-slate-800 focus:border-accent focus:ring-accent text-sm" placeholder="john@example.com" type="email"/>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-500">Phone Number</label>
+<input class="w-full rounded border-slate-200 dark:border-slate-800 dark:bg-slate-800 focus:border-accent focus:ring-accent text-sm" placeholder="+234 800 000 0000" type="tel"/>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-wider text-slate-500">Property Interest</label>
+<select class="w-full rounded border-slate-200 dark:border-slate-800 dark:bg-slate-800 focus:border-accent focus:ring-accent text-sm">
+<option>Luxury Apartment</option>
+<option>Gated Villa</option>
+<option>Commercial Space</option>
+<option>Land / Plot</option>
+</select>
+</div>
+<div class="md:col-span-2 pt-4">
+<button class="w-full bg-accent text-primary font-bold py-4 rounded hover:bg-opacity-90 transition-all text-lg shadow-lg" type="submit">
+                        Submit Request
+                    </button>
+<p class="text-center text-xs text-slate-400 mt-4">By submitting, you agree to our Terms of Service and Privacy Policy.</p>
+</div>
+</form>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark py-12 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<a class="flex items-center gap-2 mb-6" href="#">
+<span class="material-symbols-outlined text-primary dark:text-accent text-3xl">domain</span>
+<span class="text-xl font-bold tracking-tight text-primary dark:text-slate-100">Salesville</span>
+</a>
+<p class="text-sm text-slate-500 leading-relaxed">
+                    Lagos' premier luxury real estate brokerage. Helping you secure high-yield properties in Nigeria's most coveted areas.
+                </p>
+</div>
+<div>
+<h4 class="font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-accent" href="#">Properties</a></li>
+<li><a class="hover:text-accent" href="#">Selling</a></li>
+<li><a class="hover:text-accent" href="#">Property Management</a></li>
+<li><a class="hover:text-accent" href="#">Investment Advice</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Support</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-accent" href="#">Contact Us</a></li>
+<li><a class="hover:text-accent" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-accent" href="#">Terms &amp; Conditions</a></li>
+<li><a class="hover:text-accent" href="#">FAQs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Contact</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-sm text-accent">location_on</span>
+                        Victoria Island, Lagos, Nigeria
+                    </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-accent">mail</span>
+                        info@salesville.com
+                    </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-accent">call</span>
+                        +234 1 234 5678
+                    </li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-400">
+            © 2024 Salesville Properties Limited. All rights reserved.
+        </div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white size-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform cursor-pointer" href="https://wa.me/2340000000000">
+<svg fill="currentColor" height="32" viewbox="0 0 448 512" width="32" xmlns="http://www.w3.org/2000/svg">
+<path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.5-2.8-23.2-8.5-44.2-27.1-16.4-14.6-27.4-32.7-30.6-38.1-3.2-5.5-.3-8.5 2.5-11.2 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.3 3.7-5.5 5.5-9.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.7 23.5 9.2 31.6 11.8 13.3 4.2 25.4 3.6 35 2.2 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path>
+</svg>
+</a>
+</body></html>
